@@ -1,2 +1,7 @@
 venv/
 .env
+__pycache__/
+*.py[cod]
+binary_tronics_db
+db.sqlite3
+db.sqlite3-journal
